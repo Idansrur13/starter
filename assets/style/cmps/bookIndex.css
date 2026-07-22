@@ -1,0 +1,13 @@
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    padding: 40px;
+    border: 1px solid darkcyan;
+
+}
+
+.book-card {
+    border: 1px solid darkcyan;
+
+}
