@@ -1,9 +1,14 @@
-export default function BookDetails(book) {
+export default function BookDetails({Book}) {
+
+    if (!Book) return     console.log( Book,'bvvbsdgaasdgdf')
+
+    console.log(Book, 'bvvbv')
     return (
-                 <div className='book-card' >
-                        <p>{book.title}</p>
-                        <p>{book.subtitle}</p>
-                        <p>{book.pageCount}</p>
+                 <div className='book-details' >
+                    
+                        <p>{Book.title}ff</p>
+                        <p>{Book.subtitle}</p>
+                        <p>{Book.pageCount}</p>
                     </div>
     )
 }

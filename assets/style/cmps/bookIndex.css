@@ -1,13 +1,70 @@
+.book-index {
+
+    margin-inline: auto;
+    padding: 16px;
+}
+
 .books-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
     gap: 16px;
-    padding: 40px;
-    border: 1px solid darkcyan;
-
+    padding-block: 24px;
 }
 
 .book-card {
-    border: 1px solid darkcyan;
+    display: flex;
+    flex-direction: column;
 
+    gap: 4px;
+    padding: 16px;
+    background: white;
+    border: 1px solid var(--gray1);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px #1313131a;
+    transition: transform 0.3s;
+}
+
+.book-details {
+    position: absolute;
+
+    inset: 1;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+    padding: 16px;
+    background: rgb(255, 255, 255);
+    border: 1px solid var(--gray1);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px #1313131a;
+    transition: transform 0.3s;
+}
+
+.book-card:hover {
+    background-color: #dbf8ec;
+    box-shadow: inset;
+}
+
+
+.book-card p {
+    margin: 0;
+    color: var(--gray3);
+}
+
+.book-card .book-pirce-pages {
+    border-top: 1px solid #cbc9c9;
+    padding-top: 10px;
+    margin-top: auto;
+    display: flex;
+    justify-content: space-around;
+    font-weight: 500;
+    gap: 4px;
+}
+
+.book-card .title {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--clr1);
+    margin-bottom: 0.25em;
 }
